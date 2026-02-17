@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Works</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI",sans-serif;
+    background:linear-gradient(135deg,#1d2671,#c33764);
+    padding:50px;
+}
+
+h2{
+    text-align:center;
+    color:#fff;
+    font-size:38px;
+    margin-bottom:50px;
+}
+
+/* GRID */
+.works-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+}
+
+/* CARD */
+.work-card{
+    background:linear-gradient(135deg,#ffffff,#f1f1f1);
+    border-radius:18px;
+    box-shadow:0 18px 40px rgba(0,0,0,0.25);
+    overflow:hidden;
+    height:310px;
+    display:flex;
+    flex-direction:column;
+    transition:0.3s;
+}
+.work-card:hover{
+    transform:translateY(-10px);
+}
+
+/* TOP COLOR STRIP – COMMON */
+.color-bar{
+    height:12px;
+    width:100%;
+   
+}
+
+/* BODY */
+.card-body{
+    display:flex;
+    height:100%;
+}
+
+/* IMAGE */
+.card-img{
+    width:45%;
+    background:#fafafa;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+}
+.card-img img{
+    width:90%;
+    height:90%;
+    object-fit:contain; /* NO CROP */
+}
+
+/* CONTENT */
+.card-content{
+    width:55%;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+.card-content h3{
+    margin:0;
+    font-size:21px;
+}
+.card-content p{
+    font-size:14.5px;
+    line-height:1.6;
+    color:#444;
+}
+
+/* BUTTON */
+.figma-btn{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#fff;
+    padding:11px 18px;
+    border-radius:10px;
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    width:fit-content;
+    font-size:14px;
+    transition:all 0.3s ease;   /* IMPORTANT */
+}
+
+/* MILD HOVER EFFECT */
+.figma-btn:hover{
+    background:linear-gradient(135deg,#7f7fd5,#86a8e7);
+    transform:translateY(-2px);     /* slight lift */
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+
+/* MODAL */
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.75);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:999;
+}
+.modal img{
+    max-width:90%;
+    max-height:90%;
+    background:#fff;
+    padding:15px;
+    border-radius:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .works-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:600px){
+    .works-grid{grid-template-columns:1fr;}
+    .work-card{height:auto;}
+    .card-body{flex-direction:column;}
+    .card-img,.card-content{width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<h2>My Works</h2>
+
+<div class="works-grid">
+
+<!-- 1 -->
+<div class="work-card">
+<div class="color-bar" style="background:linear-gradient(90deg,#ff512f,#dd2476);"></div>
+<div class="card-body">
+<div class="card-img" onclick="openImg(this)"><img src="project1.jpg"></div>
+<div class="card-content">
+<h3>Online Grocery Store</h3>
+<p>An online grocery shopping platform where users can browse products, add items to cart and place orders easily.</p>
+<a class="figma-btn" href="https://www.figma.com/design/gWgvBLFLY8oV1W2698GNaL/Shyamala-Devi-s-team-library?node-id=0-1" target="_blank">
+<i class="fa-brands fa-figma"></i> View Figma</a>
+</div>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="work-card">
+<div class="color-bar" style="background:linear-gradient(90deg,#36d1dc,#5b86e5);"></div>
+<div class="card-body">
+<div class="card-img" onclick="openImg(this)"><img src="project2.jpg"></div>
+<div class="card-content">
+<h3>Project Management System</h3>
+<p>A role-based project management system with Admin, Project Manager, Team Manager and Team Member logins.</p>
+<a class="figma-btn" href="https://www.figma.com/design/gWgvBLFLY8oV1W2698GNaL/Shyamala-Devi-s-team-library?node-id=3343-2" target="_blank">
+<i class="fa-brands fa-figma"></i> View Figma</a>
+</div>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="work-card">
+<div class="color-bar" style="background:linear-gradient(90deg,#11998e,#38ef7d);"></div>
+<div class="card-body">
+<div class="card-img" onclick="openImg(this)"><img src="project3.png"></div>
+<div class="card-content">
+<h3>Hospital Management System</h3>
+<p>A complete hospital management solution handling doctors, patients, pharmacy, lab reports and prescriptions.</p>
+<a class="figma-btn" href="https://www.figma.com/design/gWgvBLFLY8oV1W2698GNaL/Shyamala-Devi-s-team-library?node-id=3313-2" target="_blank">
+<i class="fa-brands fa-figma"></i> View Figma</a>
+</div>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="work-card">
+<div class="color-bar" style="background:linear-gradient(90deg,#f7971e,#ffd200);"></div>
+<div class="card-body">
+<div class="card-img" onclick="openImg(this)"><img src="project4.jpg"></div>
+<div class="card-content">
+<h3>Recipe Finder Website</h3>
+<p>A modern recipe discovery platform with ingredients, step-by-step cooking instructions and videos.</p>
+<a class="figma-btn" href="https://www.figma.com/design/2QGjRmiWl51Lsw4CQ3Gt7O/Shyamala?node-id=123-10609" target="_blank">
+<i class="fa-brands fa-figma"></i> View Figma</a>
+</div>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="work-card">
+<div class="color-bar" style="background:linear-gradient(90deg,#7f00ff,#e100ff);"></div>
+<div class="card-body">
+<div class="card-img" onclick="openImg(this)"><img src="project5.jpg"></div>
+<div class="card-content">
+<h3>Movie Ticket Booking</h3>
+<p>An online movie ticket booking system with theatre selection, seat booking and secure payments.</p>
+<a class="figma-btn" href="https://www.figma.com/design/Mg2d4m9FeaRq6qH7PQSOHg/Shyam?node-id=20-2085" target="_blank">
+<i class="fa-brands fa-figma"></i> View Figma</a>
+</div>
+</div>
+</div>
+
+<!-- 6 -->
+<div class="work-card">
+<div class="color-bar" style="background:linear-gradient(90deg,#ff8008,#ffc837);"></div>
+<div class="card-body">
+<div class="card-img" onclick="openImg(this)"><img src="project6.png"></div>
+<div class="card-content">
+<h3>AI Chatbot Application</h3>
+<p>An AI-powered chatbot similar to ChatGPT that provides instant responses and smart assistance.</p>
+<a class="figma-btn" href="https://www.figma.com/design/Mg2d4m9FeaRq6qH7PQSOHg/Shyam?node-id=122-2568" target="_blank">
+<i class="fa-brands fa-figma"></i> View Figma</a>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="imgModal" onclick="closeImg()">
+<img id="modalImg">
+</div>
+
+<script>
+function openImg(el){
+document.getElementById("imgModal").style.display="flex";
+document.getElementById("modalImg").src=el.querySelector("img").src;
+}
+function closeImg(){
+document.getElementById("imgModal").style.display="none";
+}
+</script>
+
+</body>
+</html>
